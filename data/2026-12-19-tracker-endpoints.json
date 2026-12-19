@@ -1,0 +1,919 @@
+{
+  "analytics.tiktok.com": {
+    "host": "analytics.tiktok.com",
+    "ip": "23.199.62.77",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "analytics.globetrotter.de": {
+    "host": "analytics.globetrotter.de",
+    "ip": "216.239.32.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "bat.bing.com": {
+    "host": "bat.bing.com",
+    "ip": "150.171.29.10",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "b.clarity.ms": {
+    "host": "b.clarity.ms",
+    "ip": "4.153.129.168",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "cdn.matomo.cloud": {
+    "host": "cdn.matomo.cloud",
+    "ip": "18.173.154.117",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "analytics.google.com": {
+    "host": "analytics.google.com",
+    "ip": "216.239.32.181",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "analytics.hoppinger.com": {
+    "host": "analytics.hoppinger.com",
+    "ip": "34.49.137.177",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "analytics.twitter.com": {
+    "host": "analytics.twitter.com",
+    "ip": "162.159.140.229",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "antoni.de": {
+    "host": "antoni.de",
+    "ip": "141.193.213.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "cdn.segment.com": {
+    "host": "cdn.segment.com",
+    "ip": "108.138.32.174",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "c.clarity.ms": {
+    "host": "c.clarity.ms",
+    "ip": "150.171.109.103",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "api.segment.io": {
+    "host": "api.segment.io",
+    "ip": "52.27.39.229",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "alb.reddit.com": {
+    "host": "alb.reddit.com",
+    "ip": "151.101.129.140",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "connect.facebook.net": {
+    "host": "connect.facebook.net",
+    "ip": "157.240.223.15",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "cloudflareinsights.com": {
+    "host": "cloudflareinsights.com",
+    "ip": "104.16.80.73",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "collect.s360digital.com": {
+    "host": "collect.s360digital.com",
+    "ip": "216.239.32.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "analytics.files.fm": {
+    "host": "analytics.files.fm",
+    "ip": "159.148.57.60",
+    "ip_country": "LV",
+    "ip_region": "EU",
+    "org": null
+  },
+  "analytics.ekosport.fr": {
+    "host": "analytics.ekosport.fr",
+    "ip": "34.95.104.220",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "analytics.fabrique.nl": {
+    "host": "analytics.fabrique.nl",
+    "ip": "216.239.36.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "ads.mindfactory.de": {
+    "host": "ads.mindfactory.de",
+    "ip": "193.158.75.60",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "i.clarity.ms": {
+    "host": "i.clarity.ms",
+    "ip": "4.153.72.49",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "f.clarity.ms": {
+    "host": "f.clarity.ms",
+    "ip": "51.8.44.252",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "h.clarity.ms": {
+    "host": "h.clarity.ms",
+    "ip": "51.8.64.151",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "gtm-cloud-image-952184152469.europe-west1.run.app": {
+    "host": "gtm-cloud-image-952184152469.europe-west1.run.app",
+    "ip": "34.143.75.2",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "googleads.g.doubleclick.net": {
+    "host": "googleads.g.doubleclick.net",
+    "ip": "142.251.157.155",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "g.clarity.ms": {
+    "host": "g.clarity.ms",
+    "ip": "20.85.17.170",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "ekino.matomo.cloud": {
+    "host": "ekino.matomo.cloud",
+    "ip": "18.157.122.248",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "htmsa.hema.nl": {
+    "host": "htmsa.hema.nl",
+    "ip": "142.250.203.211",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "helsingai.matomo.cloud": {
+    "host": "helsingai.matomo.cloud",
+    "ip": "18.195.235.189",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "eu-assets.i.posthog.com": {
+    "host": "eu-assets.i.posthog.com",
+    "ip": "172.66.166.164",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "factorial.com": {
+    "host": "factorial.com",
+    "ip": "104.16.212.116",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "ecom-data.kruidvat.nl": {
+    "host": "ecom-data.kruidvat.nl",
+    "ip": "216.239.36.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "ct.pinterest.com": {
+    "host": "ct.pinterest.com",
+    "ip": "2.21.20.135",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "eu.i.posthog.com": {
+    "host": "eu.i.posthog.com",
+    "ip": "3.40.5.183",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "data.netlife.com": {
+    "host": "data.netlife.com",
+    "ip": "51.158.128.80",
+    "ip_country": "NL",
+    "ip_region": "EU",
+    "org": null
+  },
+  "gateway.contabo.com": {
+    "host": "gateway.contabo.com",
+    "ip": "136.82.62.42",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "data.redkiwi.com": {
+    "host": "data.redkiwi.com",
+    "ip": "142.250.203.211",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "data-0de49.clever-age.com": {
+    "host": "data-0de49.clever-age.com",
+    "ip": "34.117.86.130",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "gtmss-addingwell.converteo.com": {
+    "host": "gtmss-addingwell.converteo.com",
+    "ip": "34.102.234.185",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "gtm.beterbed.nl": {
+    "host": "gtm.beterbed.nl",
+    "ip": "34.102.168.200",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "k.clarity.ms": {
+    "host": "k.clarity.ms",
+    "ip": "172.175.38.6",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "l.clarity.ms": {
+    "host": "l.clarity.ms",
+    "ip": "51.8.207.171",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "knime.matomo.cloud": {
+    "host": "knime.matomo.cloud",
+    "ip": "18.157.122.248",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "js.hubspot.com": {
+    "host": "js.hubspot.com",
+    "ip": "104.17.91.187",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "js.hs-scripts.com": {
+    "host": "js.hs-scripts.com",
+    "ip": "104.16.141.209",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "js.hs-analytics.net": {
+    "host": "js.hs-analytics.net",
+    "ip": "104.16.160.168",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "livestorm.matomo.cloud": {
+    "host": "livestorm.matomo.cloud",
+    "ip": "18.157.122.248",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "j.clarity.ms": {
+    "host": "j.clarity.ms",
+    "ip": "52.184.215.111",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "klang.ai": {
+    "host": "klang.ai",
+    "ip": "104.21.33.55",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "lightonai.matomo.cloud": {
+    "host": "lightonai.matomo.cloud",
+    "ip": "3.126.133.169",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "internxt.com": {
+    "host": "internxt.com",
+    "ip": "172.66.174.172",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "metrics.internxt.com": {
+    "host": "metrics.internxt.com",
+    "ip": "142.250.203.211",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "metrics.brevo.com": {
+    "host": "metrics.brevo.com",
+    "ip": "141.101.90.106",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "m1.connox.nl": {
+    "host": "m1.connox.nl",
+    "ip": "136.243.35.234",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "level-level.com": {
+    "host": "level-level.com",
+    "ip": "104.26.5.218",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "matomo2.marceldev.fr": {
+    "host": "matomo2.marceldev.fr",
+    "ip": "158.255.65.173",
+    "ip_country": "FR",
+    "ip_region": "EU",
+    "org": null
+  },
+  "one.gazelle.nl": {
+    "host": "one.gazelle.nl",
+    "ip": "216.239.32.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "mtrcs.omoda.nl": {
+    "host": "mtrcs.omoda.nl",
+    "ip": "51.158.227.247",
+    "ip_country": "NL",
+    "ip_region": "EU",
+    "org": null
+  },
+  "matomo.publicisfrance.com": {
+    "host": "matomo.publicisfrance.com",
+    "ip": "212.129.38.226",
+    "ip_country": "FR",
+    "ip_region": "EU",
+    "org": null
+  },
+  "metrics.diconium.com": {
+    "host": "metrics.diconium.com",
+    "ip": "51.12.31.6",
+    "ip_country": "SE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "p.clarity.ms": {
+    "host": "p.clarity.ms",
+    "ip": "20.80.25.186",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "region1.google-analytics.com": {
+    "host": "region1.google-analytics.com",
+    "ip": "216.239.34.36",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "pagead2.googlesyndication.com": {
+    "host": "pagead2.googlesyndication.com",
+    "ip": "142.251.152.155",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "snap.licdn.com": {
+    "host": "snap.licdn.com",
+    "ip": "23.218.217.179",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "qualifio.matomo.cloud": {
+    "host": "qualifio.matomo.cloud",
+    "ip": "3.126.133.169",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "plausible.io": {
+    "host": "plausible.io",
+    "ip": "185.111.111.156",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "sgtm.adyen.com": {
+    "host": "sgtm.adyen.com",
+    "ip": "35.190.40.18",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "pra.praxis.nl": {
+    "host": "pra.praxis.nl",
+    "ip": "34.1.253.242",
+    "ip_country": "NL",
+    "ip_region": "EU",
+    "org": null
+  },
+  "scripts.clarity.ms": {
+    "host": "scripts.clarity.ms",
+    "ip": "150.171.109.103",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "sc-static.net": {
+    "host": "sc-static.net",
+    "ip": "3.163.248.4",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "s.pinimg.com": {
+    "host": "s.pinimg.com",
+    "ip": "151.101.64.84",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "script.crazyegg.com": {
+    "host": "script.crazyegg.com",
+    "ip": "104.19.147.8",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "px.ads.linkedin.com": {
+    "host": "px.ads.linkedin.com",
+    "ip": "172.64.146.215",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "region1.analytics.google.com": {
+    "host": "region1.analytics.google.com",
+    "ip": "216.239.34.36",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "s2s.voetbalshop.nl": {
+    "host": "s2s.voetbalshop.nl",
+    "ip": "104.20.40.46",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "sgtm.xenos.nl": {
+    "host": "sgtm.xenos.nl",
+    "ip": "34.8.55.45",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "sgtm.adaptagency.com": {
+    "host": "sgtm.adaptagency.com",
+    "ip": "216.239.38.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "sgtm.fattureincloud.it": {
+    "host": "sgtm.fattureincloud.it",
+    "ip": "34.36.28.38",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "script.hotjar.com": {
+    "host": "script.hotjar.com",
+    "ip": "18.67.13.14",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "sgtm.macaw.net": {
+    "host": "sgtm.macaw.net",
+    "ip": "216.239.38.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "t.co": {
+    "host": "t.co",
+    "ip": "172.66.0.227",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "t.clarity.ms": {
+    "host": "t.clarity.ms",
+    "ip": "20.80.37.232",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "static.ads-twitter.com": {
+    "host": "static.ads-twitter.com",
+    "ip": "140.248.148.157",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "static.cloudflareinsights.com": {
+    "host": "static.cloudflareinsights.com",
+    "ip": "104.16.79.73",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "tag.top1toys.nl": {
+    "host": "tag.top1toys.nl",
+    "ip": "167.235.228.172",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "static.hotjar.com": {
+    "host": "static.hotjar.com",
+    "ip": "18.66.192.32",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "sst.action.com": {
+    "host": "sst.action.com",
+    "ip": "51.159.87.70",
+    "ip_country": "FR",
+    "ip_region": "EU",
+    "org": null
+  },
+  "stats.g.doubleclick.net": {
+    "host": "stats.g.doubleclick.net",
+    "ip": "142.251.127.156",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "sst.deptagency.com": {
+    "host": "sst.deptagency.com",
+    "ip": "104.18.10.39",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "tag.futurumshop.nl": {
+    "host": "tag.futurumshop.nl",
+    "ip": "8.233.94.43",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "ssgtm.novicell.com": {
+    "host": "ssgtm.novicell.com",
+    "ip": "20.50.2.30",
+    "ip_country": "NL",
+    "ip_region": "EU",
+    "org": null
+  },
+  "sst.promod.fr": {
+    "host": "sst.promod.fr",
+    "ip": "151.101.65.55",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "srv.precis.com": {
+    "host": "srv.precis.com",
+    "ip": "142.250.203.211",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "sstm.kwantum.nl": {
+    "host": "sstm.kwantum.nl",
+    "ip": "216.239.34.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "stats.apigrowth.net": {
+    "host": "stats.apigrowth.net",
+    "ip": "51.159.16.14",
+    "ip_country": "FR",
+    "ip_region": "EU",
+    "org": null
+  },
+  "sstrk.printemps.com": {
+    "host": "sstrk.printemps.com",
+    "ip": "104.18.5.80",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "stats.exoscale.com": {
+    "host": "stats.exoscale.com",
+    "ip": "194.182.162.83",
+    "ip_country": "CH",
+    "ip_region": "EU",
+    "org": null
+  },
+  "stat.cdn-reichelt.de": {
+    "host": "stat.cdn-reichelt.de",
+    "ip": "80.90.22.59",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "sst.roller.de": {
+    "host": "sst.roller.de",
+    "ip": "216.239.38.21",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "sst.omoda.nl": {
+    "host": "sst.omoda.nl",
+    "ip": "34.8.243.230",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "tr.snapchat.com": {
+    "host": "tr.snapchat.com",
+    "ip": "35.190.43.134",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.getmoss.com": {
+    "host": "www.getmoss.com",
+    "ip": "34.49.29.183",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.google-analytics.com": {
+    "host": "www.google-analytics.com",
+    "ip": "172.217.19.174",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.google.de": {
+    "host": "www.google.de",
+    "ip": "142.250.203.195",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.gamma.nl": {
+    "host": "www.gamma.nl",
+    "ip": "64.239.109.1",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.google.com": {
+    "host": "www.google.com",
+    "ip": "142.251.151.119",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "track.hubspot.com": {
+    "host": "track.hubspot.com",
+    "ip": "104.17.91.187",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "www.facebook.com": {
+    "host": "www.facebook.com",
+    "ip": "57.144.230.1",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "whodunit.matomo.cloud": {
+    "host": "whodunit.matomo.cloud",
+    "ip": "18.195.235.189",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "www.bax-shop.nl": {
+    "host": "www.bax-shop.nl",
+    "ip": "151.101.3.52",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.belsimpel.nl": {
+    "host": "www.belsimpel.nl",
+    "ip": "91.209.168.4",
+    "ip_country": "NL",
+    "ip_region": "EU",
+    "org": null
+  },
+  "www.bergfreunde.de": {
+    "host": "www.bergfreunde.de",
+    "ip": "172.67.147.243",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "www.clarity.ms": {
+    "host": "www.clarity.ms",
+    "ip": "20.250.198.32",
+    "ip_country": "CH",
+    "ip_region": "EU",
+    "org": null
+  },
+  "v3-pixal-web.etos.nl": {
+    "host": "v3-pixal-web.etos.nl",
+    "ip": "40.113.89.98",
+    "ip_country": "IE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "tss.eskimoz.fr": {
+    "host": "tss.eskimoz.fr",
+    "ip": "34.144.218.107",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "trck.spoteffects.net": {
+    "host": "trck.spoteffects.net",
+    "ip": "40.119.158.131",
+    "ip_country": "NL",
+    "ip_region": "EU",
+    "org": null
+  },
+  "tm.monks.com": {
+    "host": "tm.monks.com",
+    "ip": "142.250.203.211",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "tss.3suisses.fr": {
+    "host": "tss.3suisses.fr",
+    "ip": "34.117.24.85",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "tracking.groupe-ldlc.com": {
+    "host": "tracking.groupe-ldlc.com",
+    "ip": "91.211.166.37",
+    "ip_country": "FR",
+    "ip_region": "EU",
+    "org": null
+  },
+  "tsp.picard.fr": {
+    "host": "tsp.picard.fr",
+    "ip": "34.96.115.13",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.shop-apotheke.com": {
+    "host": "www.shop-apotheke.com",
+    "ip": "185.223.67.195",
+    "ip_country": "DE",
+    "ip_region": "EU",
+    "org": null
+  },
+  "www.googletagmanager.com": {
+    "host": "www.googletagmanager.com",
+    "ip": "142.251.157.11",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.mantel.com": {
+    "host": "www.mantel.com",
+    "ip": "34.36.247.23",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.googleadservices.com": {
+    "host": "www.googleadservices.com",
+    "ip": "142.251.143.2",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.redditstatic.com": {
+    "host": "www.redditstatic.com",
+    "ip": "151.101.193.140",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.thalia.de": {
+    "host": "www.thalia.de",
+    "ip": "104.17.102.118",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "www.voetbalshop.nl": {
+    "host": "www.voetbalshop.nl",
+    "ip": "104.20.40.46",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "www.swisssense.nl": {
+    "host": "www.swisssense.nl",
+    "ip": "172.66.174.215",
+    "ip_country": null,
+    "ip_region": "UNKNOWN",
+    "org": null
+  },
+  "www.karwei.nl": {
+    "host": "www.karwei.nl",
+    "ip": "64.239.109.65",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "www.hema.nl": {
+    "host": "www.hema.nl",
+    "ip": "18.67.13.96",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  },
+  "zmfpdat.zeeman.com": {
+    "host": "zmfpdat.zeeman.com",
+    "ip": "34.111.159.19",
+    "ip_country": "US",
+    "ip_region": "US",
+    "org": null
+  }
+}

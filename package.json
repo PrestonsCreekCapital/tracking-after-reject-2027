@@ -1,0 +1,14 @@
+{
+  "name": "tracking-after-reject-2027",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible headless Chromium crawl measuring pre-consent and post-Reject tracker behavior across 500 European homepages.",
+  "scripts": {
+    "crawl": "node scripts/crawl.mjs",
+    "summarize": "node scripts/summarize.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0"
+  }
+}

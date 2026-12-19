@@ -1,0 +1,470 @@
+{
+  "study": "Tracking after Reject: 500 EU homepages, 2027",
+  "measured_date": "2026-12-19",
+  "vantage": {
+    "city": "Dinkelsbühl",
+    "region": "Bavaria",
+    "country": "DE",
+    "asn": "AS3320 Deutsche Telekom AG",
+    "timezone": "Europe/Berlin"
+  },
+  "runtime": {
+    "browser": "Google Chrome 157.0.8103.78 (headless)",
+    "automation": "playwright-core",
+    "site_check_rules_version": "1.2.0",
+    "post_reject_window_ms": 10000
+  },
+  "cf_js_reference": {
+    "gzip_9_n_bytes": 1191,
+    "wire_bytes": 1274,
+    "source": "https://github.com/PrestonsCreekCapital/analytics-script-benchmark"
+  },
+  "overall": {
+    "sites_attempted": 500,
+    "sites_loaded_ok": 466,
+    "load_success_pct": 93.2,
+    "sites_with_banner": 336,
+    "pct_with_banner_of_loaded": 72.1,
+    "sites_with_first_layer_reject": 243,
+    "pct_first_layer_reject_of_banners": 72.3,
+    "pct_first_layer_reject_of_loaded": 52.1,
+    "sites_with_dark_pattern_or_no_first_layer_reject": 93,
+    "pct_dark_pattern_of_banners": 27.7,
+    "sites_reject_clicked": 243,
+    "sites_tracking_before_consent": 263,
+    "pct_tracking_before_consent_of_loaded": 56.4,
+    "sites_beacon_before_consent": 252,
+    "pct_beacon_before_consent_of_loaded": 54.1,
+    "sites_any_tracker_including_cookieless_before_consent": 289,
+    "sites_tracking_after_reject": 54,
+    "pct_tracking_after_reject_of_clicked": 22.2,
+    "pct_tracking_after_reject_of_loaded": 11.6,
+    "sites_beacon_after_reject": 54,
+    "pct_beacon_after_reject_of_clicked": 22.2,
+    "analytics_js_sites_measured": 267,
+    "median_analytics_js_gzip_bytes": 182754,
+    "p75_analytics_js_gzip_bytes": 308918,
+    "median_analytics_js_wire_bytes": 185089,
+    "median_all_tracker_js_gzip_bytes": 183628,
+    "cf_js_gzip_bytes": 1191,
+    "median_analytics_vs_cf_js_multiple": 153.4,
+    "sites_with_trackers_hitting_us_hq_operator": 252,
+    "pct_tracker_sites_hitting_us_hq_operator": 95.8,
+    "sites_with_trackers_hitting_eu_hq_operator_only": 0,
+    "sites_with_trackers_hitting_us_ip_endpoint": 253,
+    "pct_tracker_sites_hitting_us_ip_endpoint": 96.2,
+    "sites_with_trackers_hitting_eu_ip_endpoint": 55,
+    "pct_tracker_sites_hitting_eu_ip_endpoint": 20.9,
+    "tracker_host_hits_us_ip_pct": 90.2,
+    "tracker_host_hits_eu_ip_pct": 9.8
+  },
+  "by_bucket": {
+    "eu_saas": {
+      "sites_attempted": 200,
+      "sites_loaded_ok": 196,
+      "load_success_pct": 98,
+      "sites_with_banner": 111,
+      "pct_with_banner_of_loaded": 56.6,
+      "sites_with_first_layer_reject": 75,
+      "pct_first_layer_reject_of_banners": 67.6,
+      "pct_first_layer_reject_of_loaded": 38.3,
+      "sites_with_dark_pattern_or_no_first_layer_reject": 36,
+      "pct_dark_pattern_of_banners": 32.4,
+      "sites_reject_clicked": 75,
+      "sites_tracking_before_consent": 76,
+      "pct_tracking_before_consent_of_loaded": 38.8,
+      "sites_beacon_before_consent": 72,
+      "pct_beacon_before_consent_of_loaded": 36.7,
+      "sites_any_tracker_including_cookieless_before_consent": 89,
+      "sites_tracking_after_reject": 14,
+      "pct_tracking_after_reject_of_clicked": 18.7,
+      "pct_tracking_after_reject_of_loaded": 7.1,
+      "sites_beacon_after_reject": 14,
+      "pct_beacon_after_reject_of_clicked": 18.7,
+      "analytics_js_sites_measured": 79,
+      "median_analytics_js_gzip_bytes": 191794,
+      "p75_analytics_js_gzip_bytes": 270869,
+      "median_analytics_js_wire_bytes": 194195,
+      "median_all_tracker_js_gzip_bytes": 198121,
+      "cf_js_gzip_bytes": 1191,
+      "median_analytics_vs_cf_js_multiple": 161,
+      "sites_with_trackers_hitting_us_hq_operator": 72,
+      "pct_tracker_sites_hitting_us_hq_operator": 94.7,
+      "sites_with_trackers_hitting_eu_hq_operator_only": 0,
+      "sites_with_trackers_hitting_us_ip_endpoint": 71,
+      "pct_tracker_sites_hitting_us_ip_endpoint": 93.4,
+      "sites_with_trackers_hitting_eu_ip_endpoint": 19,
+      "pct_tracker_sites_hitting_eu_ip_endpoint": 25,
+      "tracker_host_hits_us_ip_pct": 89.8,
+      "tracker_host_hits_eu_ip_pct": 10.2
+    },
+    "ecommerce": {
+      "sites_attempted": 150,
+      "sites_loaded_ok": 126,
+      "load_success_pct": 84,
+      "sites_with_banner": 116,
+      "pct_with_banner_of_loaded": 92.1,
+      "sites_with_first_layer_reject": 87,
+      "pct_first_layer_reject_of_banners": 75,
+      "pct_first_layer_reject_of_loaded": 69,
+      "sites_with_dark_pattern_or_no_first_layer_reject": 29,
+      "pct_dark_pattern_of_banners": 25,
+      "sites_reject_clicked": 87,
+      "sites_tracking_before_consent": 93,
+      "pct_tracking_before_consent_of_loaded": 73.8,
+      "sites_beacon_before_consent": 89,
+      "pct_beacon_before_consent_of_loaded": 70.6,
+      "sites_any_tracker_including_cookieless_before_consent": 101,
+      "sites_tracking_after_reject": 22,
+      "pct_tracking_after_reject_of_clicked": 25.3,
+      "pct_tracking_after_reject_of_loaded": 17.5,
+      "sites_beacon_after_reject": 22,
+      "pct_beacon_after_reject_of_clicked": 25.3,
+      "analytics_js_sites_measured": 94,
+      "median_analytics_js_gzip_bytes": 10429,
+      "p75_analytics_js_gzip_bytes": 208514,
+      "median_analytics_js_wire_bytes": 10391,
+      "median_all_tracker_js_gzip_bytes": 54085,
+      "cf_js_gzip_bytes": 1191,
+      "median_analytics_vs_cf_js_multiple": 8.8,
+      "sites_with_trackers_hitting_us_hq_operator": 91,
+      "pct_tracker_sites_hitting_us_hq_operator": 97.8,
+      "sites_with_trackers_hitting_eu_hq_operator_only": 0,
+      "sites_with_trackers_hitting_us_ip_endpoint": 91,
+      "pct_tracker_sites_hitting_us_ip_endpoint": 97.8,
+      "sites_with_trackers_hitting_eu_ip_endpoint": 17,
+      "pct_tracker_sites_hitting_eu_ip_endpoint": 18.3,
+      "tracker_host_hits_us_ip_pct": 89.4,
+      "tracker_host_hits_eu_ip_pct": 10.6
+    },
+    "agency": {
+      "sites_attempted": 150,
+      "sites_loaded_ok": 144,
+      "load_success_pct": 96,
+      "sites_with_banner": 109,
+      "pct_with_banner_of_loaded": 75.7,
+      "sites_with_first_layer_reject": 81,
+      "pct_first_layer_reject_of_banners": 74.3,
+      "pct_first_layer_reject_of_loaded": 56.3,
+      "sites_with_dark_pattern_or_no_first_layer_reject": 28,
+      "pct_dark_pattern_of_banners": 25.7,
+      "sites_reject_clicked": 81,
+      "sites_tracking_before_consent": 94,
+      "pct_tracking_before_consent_of_loaded": 65.3,
+      "sites_beacon_before_consent": 91,
+      "pct_beacon_before_consent_of_loaded": 63.2,
+      "sites_any_tracker_including_cookieless_before_consent": 99,
+      "sites_tracking_after_reject": 18,
+      "pct_tracking_after_reject_of_clicked": 22.2,
+      "pct_tracking_after_reject_of_loaded": 12.5,
+      "sites_beacon_after_reject": 18,
+      "pct_beacon_after_reject_of_clicked": 22.2,
+      "analytics_js_sites_measured": 94,
+      "median_analytics_js_gzip_bytes": 185911,
+      "p75_analytics_js_gzip_bytes": 340453,
+      "median_analytics_js_wire_bytes": 188854,
+      "median_all_tracker_js_gzip_bytes": 200678,
+      "cf_js_gzip_bytes": 1191,
+      "median_analytics_vs_cf_js_multiple": 156.1,
+      "sites_with_trackers_hitting_us_hq_operator": 89,
+      "pct_tracker_sites_hitting_us_hq_operator": 94.7,
+      "sites_with_trackers_hitting_eu_hq_operator_only": 0,
+      "sites_with_trackers_hitting_us_ip_endpoint": 91,
+      "pct_tracker_sites_hitting_us_ip_endpoint": 96.8,
+      "sites_with_trackers_hitting_eu_ip_endpoint": 19,
+      "pct_tracker_sites_hitting_eu_ip_endpoint": 20.2,
+      "tracker_host_hits_us_ip_pct": 91.1,
+      "tracker_host_hits_eu_ip_pct": 8.9
+    }
+  },
+  "by_ecommerce_country": {
+    "NL": {
+      "sites_attempted": 50,
+      "sites_loaded_ok": 44,
+      "load_success_pct": 88,
+      "sites_with_banner": 39,
+      "pct_with_banner_of_loaded": 88.6,
+      "sites_with_first_layer_reject": 30,
+      "pct_first_layer_reject_of_banners": 76.9,
+      "pct_first_layer_reject_of_loaded": 68.2,
+      "sites_with_dark_pattern_or_no_first_layer_reject": 9,
+      "pct_dark_pattern_of_banners": 23.1,
+      "sites_reject_clicked": 30,
+      "sites_tracking_before_consent": 34,
+      "pct_tracking_before_consent_of_loaded": 77.3,
+      "sites_beacon_before_consent": 34,
+      "pct_beacon_before_consent_of_loaded": 77.3,
+      "sites_any_tracker_including_cookieless_before_consent": 36,
+      "sites_tracking_after_reject": 14,
+      "pct_tracking_after_reject_of_clicked": 46.7,
+      "pct_tracking_after_reject_of_loaded": 31.8,
+      "sites_beacon_after_reject": 14,
+      "pct_beacon_after_reject_of_clicked": 46.7,
+      "analytics_js_sites_measured": 33,
+      "median_analytics_js_gzip_bytes": 124759,
+      "p75_analytics_js_gzip_bytes": 380664,
+      "median_analytics_js_wire_bytes": 127259,
+      "median_all_tracker_js_gzip_bytes": 141086,
+      "cf_js_gzip_bytes": 1191,
+      "median_analytics_vs_cf_js_multiple": 104.8,
+      "sites_with_trackers_hitting_us_hq_operator": 34,
+      "pct_tracker_sites_hitting_us_hq_operator": 100,
+      "sites_with_trackers_hitting_eu_hq_operator_only": 0,
+      "sites_with_trackers_hitting_us_ip_endpoint": 34,
+      "pct_tracker_sites_hitting_us_ip_endpoint": 100,
+      "sites_with_trackers_hitting_eu_ip_endpoint": 11,
+      "pct_tracker_sites_hitting_eu_ip_endpoint": 32.4,
+      "tracker_host_hits_us_ip_pct": 84.6,
+      "tracker_host_hits_eu_ip_pct": 15.4
+    },
+    "DE": {
+      "sites_attempted": 50,
+      "sites_loaded_ok": 47,
+      "load_success_pct": 94,
+      "sites_with_banner": 44,
+      "pct_with_banner_of_loaded": 93.6,
+      "sites_with_first_layer_reject": 29,
+      "pct_first_layer_reject_of_banners": 65.9,
+      "pct_first_layer_reject_of_loaded": 61.7,
+      "sites_with_dark_pattern_or_no_first_layer_reject": 15,
+      "pct_dark_pattern_of_banners": 34.1,
+      "sites_reject_clicked": 29,
+      "sites_tracking_before_consent": 30,
+      "pct_tracking_before_consent_of_loaded": 63.8,
+      "sites_beacon_before_consent": 29,
+      "pct_beacon_before_consent_of_loaded": 61.7,
+      "sites_any_tracker_including_cookieless_before_consent": 32,
+      "sites_tracking_after_reject": 6,
+      "pct_tracking_after_reject_of_clicked": 20.7,
+      "pct_tracking_after_reject_of_loaded": 12.8,
+      "sites_beacon_after_reject": 6,
+      "pct_beacon_after_reject_of_clicked": 20.7,
+      "analytics_js_sites_measured": 30,
+      "median_analytics_js_gzip_bytes": 10429,
+      "p75_analytics_js_gzip_bytes": 183296,
+      "median_analytics_js_wire_bytes": 10391,
+      "median_all_tracker_js_gzip_bytes": 46561,
+      "cf_js_gzip_bytes": 1191,
+      "median_analytics_vs_cf_js_multiple": 8.8,
+      "sites_with_trackers_hitting_us_hq_operator": 28,
+      "pct_tracker_sites_hitting_us_hq_operator": 93.3,
+      "sites_with_trackers_hitting_eu_hq_operator_only": 0,
+      "sites_with_trackers_hitting_us_ip_endpoint": 28,
+      "pct_tracker_sites_hitting_us_ip_endpoint": 93.3,
+      "sites_with_trackers_hitting_eu_ip_endpoint": 4,
+      "pct_tracker_sites_hitting_eu_ip_endpoint": 13.3,
+      "tracker_host_hits_us_ip_pct": 90.9,
+      "tracker_host_hits_eu_ip_pct": 9.1
+    },
+    "FR": {
+      "sites_attempted": 50,
+      "sites_loaded_ok": 35,
+      "load_success_pct": 70,
+      "sites_with_banner": 33,
+      "pct_with_banner_of_loaded": 94.3,
+      "sites_with_first_layer_reject": 28,
+      "pct_first_layer_reject_of_banners": 84.8,
+      "pct_first_layer_reject_of_loaded": 80,
+      "sites_with_dark_pattern_or_no_first_layer_reject": 5,
+      "pct_dark_pattern_of_banners": 15.2,
+      "sites_reject_clicked": 28,
+      "sites_tracking_before_consent": 29,
+      "pct_tracking_before_consent_of_loaded": 82.9,
+      "sites_beacon_before_consent": 26,
+      "pct_beacon_before_consent_of_loaded": 74.3,
+      "sites_any_tracker_including_cookieless_before_consent": 33,
+      "sites_tracking_after_reject": 2,
+      "pct_tracking_after_reject_of_clicked": 7.1,
+      "pct_tracking_after_reject_of_loaded": 5.7,
+      "sites_beacon_after_reject": 2,
+      "pct_beacon_after_reject_of_clicked": 7.1,
+      "analytics_js_sites_measured": 31,
+      "median_analytics_js_gzip_bytes": 10429,
+      "p75_analytics_js_gzip_bytes": 203226,
+      "median_analytics_js_wire_bytes": 10391,
+      "median_all_tracker_js_gzip_bytes": 18975,
+      "cf_js_gzip_bytes": 1191,
+      "median_analytics_vs_cf_js_multiple": 8.8,
+      "sites_with_trackers_hitting_us_hq_operator": 29,
+      "pct_tracker_sites_hitting_us_hq_operator": 100,
+      "sites_with_trackers_hitting_eu_hq_operator_only": 0,
+      "sites_with_trackers_hitting_us_ip_endpoint": 29,
+      "pct_tracker_sites_hitting_us_ip_endpoint": 100,
+      "sites_with_trackers_hitting_eu_ip_endpoint": 2,
+      "pct_tracker_sites_hitting_eu_ip_endpoint": 6.9,
+      "tracker_host_hits_us_ip_pct": 96.2,
+      "tracker_host_hits_eu_ip_pct": 3.8
+    }
+  },
+  "top_cmps": [
+    {
+      "id": "cookiebot",
+      "count": 51
+    },
+    {
+      "id": "usercentrics",
+      "count": 45
+    },
+    {
+      "id": "onetrust",
+      "count": 42
+    },
+    {
+      "id": "didomi",
+      "count": 22
+    },
+    {
+      "id": "hubspot-banner",
+      "count": 10
+    },
+    {
+      "id": "consentmanager",
+      "count": 8
+    },
+    {
+      "id": "axeptio",
+      "count": 5
+    },
+    {
+      "id": "cookie-script",
+      "count": 4
+    },
+    {
+      "id": "borlabs",
+      "count": 3
+    },
+    {
+      "id": "cookieyes",
+      "count": 2
+    },
+    {
+      "id": "cookiefirst",
+      "count": 2
+    },
+    {
+      "id": "iubenda",
+      "count": 2
+    },
+    {
+      "id": "osano",
+      "count": 1
+    },
+    {
+      "id": "complianz",
+      "count": 1
+    },
+    {
+      "id": "trustarc",
+      "count": 1
+    }
+  ],
+  "top_pre_consent_trackers": [
+    {
+      "id": "gtm",
+      "count": 192
+    },
+    {
+      "id": "ga4",
+      "count": 143
+    },
+    {
+      "id": "google-ads",
+      "count": 97
+    },
+    {
+      "id": "linkedin",
+      "count": 19
+    },
+    {
+      "id": "matomo",
+      "count": 18
+    },
+    {
+      "id": "bing-uet",
+      "count": 17
+    },
+    {
+      "id": "clarity",
+      "count": 17
+    },
+    {
+      "id": "meta-pixel",
+      "count": 16
+    },
+    {
+      "id": "hubspot",
+      "count": 10
+    },
+    {
+      "id": "ua",
+      "count": 8
+    },
+    {
+      "id": "posthog",
+      "count": 6
+    },
+    {
+      "id": "campaign-manager",
+      "count": 6
+    },
+    {
+      "id": "tiktok",
+      "count": 5
+    },
+    {
+      "id": "segment",
+      "count": 4
+    },
+    {
+      "id": "google-tag",
+      "count": 3
+    }
+  ],
+  "top_post_reject_trackers": [
+    {
+      "id": "ga4",
+      "count": 30
+    },
+    {
+      "id": "clarity",
+      "count": 11
+    },
+    {
+      "id": "gtm",
+      "count": 9
+    },
+    {
+      "id": "google-ads",
+      "count": 8
+    },
+    {
+      "id": "bing-uet",
+      "count": 8
+    },
+    {
+      "id": "posthog",
+      "count": 4
+    },
+    {
+      "id": "tiktok",
+      "count": 3
+    },
+    {
+      "id": "linkedin",
+      "count": 2
+    },
+    {
+      "id": "matomo",
+      "count": 2
+    },
+    {
+      "id": "x-ads",
+      "count": 1
+    },
+    {
+      "id": "hubspot",
+      "count": 1
+    }
+  ],
+  "unique_tracker_hosts_geolocated": 131
+}
